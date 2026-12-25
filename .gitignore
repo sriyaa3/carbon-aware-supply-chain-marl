@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.claude/
+.ipynb_checkpoints/
+outputs/
+*.docx
+*.pptx
